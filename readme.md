@@ -222,46 +222,6 @@ Circlet/
 └── README.md
 ```
 
-> **Note:** If your `.c` file names are different, keep your existing file names. The above structure is only an example.
-
----
-
-# ▶️ How to Run the Programs
-
-## 1. Clone the Repository
-
-Clone the repository to your local system.
-
-## 2. Open the Project
-
-Open the `Circlet` folder in **Visual Studio Code**.
-
-## 3. Compile the C Program
-
-Use a C compiler such as **GCC**.
-
-Example:
-
-```bash
-gcc Q1.c -o Q1
-```
-
-## 4. Run the Program
-
-```bash
-./Q1
-```
-
-For Windows:
-
-```bash
-Q1.exe
-```
-
-Repeat the same process for Q2, Q3, Q4, Q5, Q6, and Q7.
-
----
-
 # 💡 Learning Outcomes
 
 After completing this practical, I learned:
