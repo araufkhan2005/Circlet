@@ -192,12 +192,11 @@ Develop a program that prints the given **Custom pattern** using a nested `for` 
 
 ```text
 * * * * *
-* * * *
-* * *
-* *
-*
+*       *
+* * * * *
+*       *
+*       *
 ```
-
 ### Concept Used
 
 * Nested `for` loop
@@ -296,7 +295,7 @@ After completing this practical, I learned:
 
 # 👨‍💻 Author
 
-**Arauf Khan**
+**mohammed alikhan**
 
 GitHub Repository:
 
